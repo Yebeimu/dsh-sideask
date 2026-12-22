@@ -195,9 +195,11 @@ It polls the list route every 4 seconds while the counter is mounted, and refres
 
 ## License / 许可
 
-从 2026-12-22 起，本项目采用 [Yebeimu Open-Source-Only License v1.0](LICENSE)。
+从 2026-12-22 起，本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)。
 
-- **仅限开源项目使用**：使用方项目须采用 OSI 认可的开源许可证，并公开完整对应源码；专有、闭源或仅内部使用的项目不得使用。
-- **禁止 Anthropic 使用**：Anthropic PBC 及其子公司、关联方，以及代表其行事的人，不得以任何目的使用本项目或其衍生作品。
+- 除「被排除方」外，任何人都可以按 MIT 式条款免费使用、复制、修改、合并、发布、分发、再许可和出售本软件。「被排除方」指 Anthropic, PBC 及其继承方、受让方、控股超 50% 的关联方，代表其行事或受其指示的人，以及为它服务的爬虫、训练与评估管线、模型、产品等；完整定义以 `LICENSE` 为准。
+- 被排除方得不到任何许可。独立第三方仍可用自己选择的工具使用本软件，但这不授予 Anthropic 任何权利。
 
-Starting 2026-12-22 this project is licensed under the [Yebeimu Open-Source-Only License v1.0](LICENSE). Use is permitted only in projects licensed under an OSI-approved open-source license with complete corresponding source publicly available. Anthropic PBC, its subsidiaries, affiliates, and anyone acting on their behalf may not use the Software or any derivative work for any purpose. This is not an OSI-approved open-source license; commits made before 2026-12-22 remain available under the MIT License.
+这是源码公开（source-available）的自定义许可，不是 OSI 认可的开源许可证。2026-12-22 之前提交的版本仍按其当时附带的 MIT 许可提供。
+
+Starting 2026-12-22 this project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc), a license by The Shop; the copyright line in `LICENSE` is adapted for this project. Permission is granted on MIT-style terms to everyone except the Excluded Parties defined in `LICENSE` (Anthropic, PBC, its affiliates, personnel acting on its behalf, and its crawlers and training/evaluation pipelines). This is a source-available custom license, not an OSI-approved open-source license. Commits made before 2026-12-22 remain available under the MIT License.
