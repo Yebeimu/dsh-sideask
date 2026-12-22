@@ -1,4 +1,5 @@
-MIT License
+Yebeimu Open-Source-Only License v1.0
+(with Anthropic exclusion)
 
 Copyright (c) 2026 Yebeimu
 
@@ -6,11 +7,61 @@ Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
 to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+copies of the Software, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Open-source-only use
+
+The rights granted above may be exercised only for, and only as part of, a
+project that:
+  (a) is licensed under an open-source license approved by the Open Source
+      Initiative (OSI); and
+  (b) makes its complete corresponding source code publicly available under
+      that license.
+
+Any use of the Software in or for a project whose source code is not publicly
+available under an OSI-approved open-source license — including any
+proprietary, closed-source, or internal-only project, product, or service —
+is not licensed and is prohibited. This includes use as a dependency, a
+component, a modified version, a basis for a derivative work, or a service
+for such a project.
+
+2. Prohibition of use by Anthropic
+
+Notwithstanding any other provision of this License, no license or permission,
+express or implied, is granted to Anthropic PBC, any of its subsidiaries or
+affiliates, or anyone acting on their behalf (collectively, "Anthropic"), to
+use, copy, modify, merge, publish, distribute, sublicense, sell, or otherwise
+exploit the Software or any derivative work for any purpose, including
+training, fine-tuning, evaluating, benchmarking, or improving any model, or
+providing any product or service. This prohibition applies regardless of
+whether Anthropic's intended use would satisfy condition 1. Any such use is
+outside the scope of this License and is unauthorized.
+
+3. Notices and redistribution
+
+The above copyright notice, this License text (including conditions 1 and 2),
+and any notices in the NOTICE file must be included in all copies or
+substantial portions of the Software. Any modified version or derivative work
+may be used, copied, distributed, or made available only as permitted by
+condition 1, subject to condition 2, and with this License and all notices
+included. You may not relicense the Software or any derivative work under
+terms that omit or relax conditions 1 or 2.
+
+4. Third-party material
+
+This License applies only to the copyrightable material owned by Yebeimu. It
+does not alter or restrict any rights already granted under another license
+for third-party material contained in or used with the Software; such
+material remains governed by its own license. Where applicable, see NOTICE.
+
+5. Termination
+
+Any breach of condition 1, 2, or 3 automatically terminates all rights granted
+to you under this License. Upon termination you must cease all use and
+distribution of the Software and destroy all copies in your possession or
+control.
+
+6. No warranty; limitation of liability
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

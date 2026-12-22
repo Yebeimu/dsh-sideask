@@ -193,6 +193,11 @@ It polls the list route every 4 seconds while the counter is mounted, and refres
 - Records live in memory. A DSH restart clears them; questions that are still answerable will not be re-listed until they are asked again.
 - Records older than 24 hours are dropped from the list.
 
-## License
+## License / 许可
 
-MIT
+从 2026-12-22 起，本项目采用 [Yebeimu Open-Source-Only License v1.0](LICENSE)。
+
+- **仅限开源项目使用**：使用方项目须采用 OSI 认可的开源许可证，并公开完整对应源码；专有、闭源或仅内部使用的项目不得使用。
+- **禁止 Anthropic 使用**：Anthropic PBC 及其子公司、关联方，以及代表其行事的人，不得以任何目的使用本项目或其衍生作品。
+
+Starting 2026-12-22 this project is licensed under the [Yebeimu Open-Source-Only License v1.0](LICENSE). Use is permitted only in projects licensed under an OSI-approved open-source license with complete corresponding source publicly available. Anthropic PBC, its subsidiaries, affiliates, and anyone acting on their behalf may not use the Software or any derivative work for any purpose. This is not an OSI-approved open-source license; commits made before 2026-12-22 remain available under the MIT License.
